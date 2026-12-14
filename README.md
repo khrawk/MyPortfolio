@@ -47,7 +47,7 @@ Adicionar um novo texto = adicionar o `data-i18n` no HTML e a chave nos **dois**
 
 1. `Settings → Pages`
 2. Source: branch `main`, pasta `/root`
-3. Salvar: o site fica disponível em `https://berkhz.github.io/MyPortfolio/`
+3. Salvar: o site fica disponível em `https://khrawk.github.io/MyPortfolio/`
 
 ---
 
